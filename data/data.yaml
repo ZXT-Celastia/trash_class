@@ -1,0 +1,15 @@
+path: C:/Users/13396/Desktop/trash_class/data
+train: train/images  # 相对路径（相对于path）
+val: valid/images
+test: test/images
+
+# 类别配置
+# Classes
+names:
+  0: Baterai
+  1: Botol
+  2: KMinuman
+  3: Kardus
+  4: Kubis
+  5: Suntik
+  6: Wortel
